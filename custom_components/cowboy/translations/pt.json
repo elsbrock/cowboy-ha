@@ -24,6 +24,15 @@
             }
         }
     },
+    "options": {
+        "step": {
+            "init": {
+                "data": {
+                    "scan_interval": "Intervalo de consulta (minutos)"
+                }
+            }
+        }
+    },
     "entity": {
         "binary_sensor": {
             "crashed": {
@@ -60,6 +69,60 @@
             },
             "total_duration": {
                 "name": "Tempo conduzido"
+            },
+            "seen_at": {
+                "name": "Visto pela última vez"
+            },
+            "last_ride_mode": {
+                "name": "Último modo de condução",
+                "state": {
+                    "adaptive_eu": "Adaptativo (UE)",
+                    "static_eu": "Estático (UE)",
+                    "static_offroad": "Estático (todo-o-terreno)",
+                    "adaptive_eco_eu": "Adaptativo Eco (UE)",
+                    "adaptive_us": "Adaptativo (EUA)",
+                    "static_us": "Estático (EUA)",
+                    "adaptive_eco_us": "Adaptativo Eco (EUA)",
+                    "assistance_off": "Assistência desligada"
+                }
+            },
+            "last_crash_started_at": {
+                "name": "Último acidente"
+            },
+            "warranty_ends_at": {
+                "name": "Fim da garantia"
+            },
+            "auto_lock": {
+                "name": "Bloqueio automático"
+            },
+            "displayed_speed": {
+                "name": "Limite de velocidade"
+            },
+            "last_trip_distance": {
+                "name": "Distância da última viagem"
+            },
+            "last_trip_ended_at": {
+                "name": "Fim da última viagem"
+            },
+            "last_trip_duration": {
+                "name": "Duração da última viagem"
+            },
+            "last_trip_co2_saved": {
+                "name": "CO2 poupado na última viagem"
+            },
+            "last_trip_calories": {
+                "name": "Calorias da última viagem"
+            },
+            "last_trip_title": {
+                "name": "Título da última viagem"
+            },
+            "today_distance": {
+                "name": "Distância hoje"
+            }
+        },
+        "update": {
+            "firmware": {
+                "name": "Firmware"
             }
         }
     }
